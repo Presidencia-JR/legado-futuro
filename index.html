@@ -615,10 +615,21 @@
     chavePix: "kendra@jrconsultoria.com.br",
     favorecido: "",    // nome de quem recebe (opcional)
     // Link do app da planilha (Apps Script, termina em /exec)
-    planilha: "https://script.google.com/macros/s/AKfycbx9N3HCEznBbQPhv7QU8lwVyN-BHAiYgLCyHcwFn7gXBge2GdN866oIse5kC2eWM8-j/exec"
+    planilha: "https://script.google.com/macros/s/AKfycbx214twDcF7Kyl4mBcjUy8bomgQycubf_l72A2MkWBkidGUqToHIy52V4DEHw5UxwW_oQ/exec"
   };
 
   const $ = id => document.getElementById(id);
+
+  /* Abre sempre na capa. O botão “Confirmar presença” rola até o formulário
+     sem gravar #confirmar no endereço (por isso recarregar volta à capa). */
+  try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch {}
+  try { if (location.hash) history.replaceState(null, "", location.pathname + location.search); } catch {}
+  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  window.addEventListener("pageshow", e => { if (e.persisted) window.scrollTo({ top: 0, left: 0, behavior: "instant" }); });
+  document.querySelector(".hero-cta").addEventListener("click", e => {
+    e.preventDefault();
+    $("confirmar").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   const guestsBox = $("guests");
   const brl = v => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 
