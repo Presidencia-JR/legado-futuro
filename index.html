@@ -525,12 +525,12 @@
     <div class="wrap rsvp-grid">
       <div>
         <h2>Confirme sua presença</h2>
-        <p>A confirmação leva menos de um minuto. Informe seus dados e o nome de cada pessoa que vai com você. A entrada custa R$ 50 por pessoa, pagos via PIX.</p>
+        <p>A confirmação leva menos de um minuto. Informe seus dados e o nome de cada pessoa que vai com você. A entrada custa R$ 40 por pessoa, pagos via PIX.</p>
         <ol class="steps">
           <li><div><strong>Preencha seus dados</strong><span>Nome, contato e como você participa.</span></div></li>
           <li><div><strong>Adicione seus acompanhantes</strong><span>Um nome completo para cada pessoa.</span></div></li>
           <li><div><strong>Confirme</strong><span>Os nomes vão direto para a lista da organização.</span></div></li>
-          <li><div><strong>Pague via PIX</strong><span>R$ 50 por pessoa, incluindo cada acompanhante.</span></div></li>
+          <li><div><strong>Pague via PIX</strong><span>R$ 40 por pessoa, incluindo cada acompanhante.</span></div></li>
         </ol>
       </div>
 
@@ -574,14 +574,14 @@
           </div>
 
           <div class="total"><span>Total de pessoas</span><strong id="total">1</strong></div>
-          <div class="total total-valor"><span>Valor a pagar</span><strong id="valor">R$ 50,00</strong></div>
+          <div class="total total-valor"><span>Valor a pagar</span><strong id="valor">R$ 40,00</strong></div>
           <button class="btn" type="submit">Confirmar presença</button>
         </form>
 
         <div class="pay" id="done" hidden>
           <h3 id="doneTitle" tabindex="-1">Quase lá</h3>
           <div class="summary"><p id="summary"></p></div>
-          <p>Valor a pagar: <strong id="valorPagar"></strong> (R$ 50 por pessoa).</p>
+          <p>Valor a pagar: <strong id="valorPagar"></strong> (R$ 40 por pessoa).</p>
           <p id="pixInfo"></p>
           <div class="pix" id="pixRow" hidden><code id="pixKey"></code><button type="button" id="copyPix">Copiar</button></div>
           <p class="hint" id="pixHint"></p>
@@ -611,7 +611,7 @@
      ============================================================ */
   const CONFIG = {
     maxAcompanhantes: 9,
-    valorPorPessoa: 50,
+    valorPorPessoa: 40,
     chavePix: "kendra@jrconsultoria.com.br",
     favorecido: "",    // nome de quem recebe (opcional)
     // Link do app da planilha (Apps Script, termina em /exec)
