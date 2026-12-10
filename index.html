@@ -212,6 +212,14 @@
   @media (min-width: 52rem) { .dress { grid-template-columns: 1fr 1fr; } }
   .dress h3 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; margin: 0 0 .5rem; }
 
+  /* ---------- Cardápio ---------- */
+  .cardapio-grid { display: grid; gap: 2rem 2.5rem; margin-top: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+  .cardapio-grid div { border-left: 1px solid var(--gold); padding-left: 1.25rem; }
+  .cardapio-grid h3 { font-family: var(--serif); font-size: 1.4rem; font-weight: 500; margin: 0 0 .5rem; color: var(--ink); }
+  .cardapio-grid ul { list-style: none; margin: 0; padding: 0; }
+  .cardapio-grid li { margin: 0 0 .35rem; }
+  .cardapio-note { margin-top: 2rem; color: var(--ink-soft); font-size: .95rem; }
+
   /* ---------- Cronograma ---------- */
   .timeline { list-style: none; margin: 2.5rem 0 0; padding: 0; position: relative; }
   .timeline::before {
@@ -517,9 +525,59 @@
         <li class="set"><span class="t-time">19h00</span><div class="t-what"><h3>Recepção e abertura</h3><p>Chegada dos convidados e abertura com fala da presidência de 2026.</p></div></li>
         <li class="set"><span class="t-time">19h15</span><div class="t-what"><h3>Apresentação de resultados de 2026</h3><p>Reconhecimento da gestão 2026.</p></div></li>
         <li class="set"><span class="t-time">19h50</span><div class="t-what"><h3>Passagem de bastão</h3><p>Apresentação das novas lideranças.</p></div></li>
-        <li class="set"><span class="t-time">20h15</span><div class="t-what"><h3>Jantar</h3><p>Será servido um buffet à vontade para todos os convidados.</p></div></li>
+        <li class="set"><span class="t-time">20h15</span><div class="t-what"><h3>Jantar</h3><p>Será servido um buffet à vontade para todos os convidados. Veja o cardápio logo abaixo.</p></div></li>
         <li class="set"><span class="t-time">22h00</span><div class="t-what"><h3>Encerramento</h3><p>Algumas palavras da presidência de 2027.</p></div></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="cardapio">
+    <div class="wrap narrow">
+      <h2>Cardápio</h2>
+      <p>O jantar será servido em formato de buffet, à vontade para todos os convidados.</p>
+      <div class="cardapio-grid">
+        <div>
+          <h3>Entradas</h3>
+          <ul>
+            <li>Barquete de gorgonzola com geleia de pimentão</li>
+            <li>Espetinhos caprese</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Saladas</h3>
+          <ul>
+            <li>Caesar salad (croutons servidos separadamente)</li>
+            <li>Mix de folhas</li>
+            <li>Cenoura</li>
+            <li>Salada de palmito ao molho do chef</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Acompanhamentos</h3>
+          <ul>
+            <li>Arroz branco</li>
+            <li>Risoto à marguerita</li>
+            <li>Penne à carbonara</li>
+            <li>Legumes assados</li>
+            <li>Estrogonofe de alcatra</li>
+            <li>Parmegiana de frango</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sobremesa</h3>
+          <ul>
+            <li>Brownie com calda de chocolate servida separadamente</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Bebidas</h3>
+          <ul>
+            <li>Água</li>
+            <li>Suco de laranja</li>
+            <li>Coca-Cola e Coca-Cola Zero</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
